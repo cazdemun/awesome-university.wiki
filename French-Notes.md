@@ -6,7 +6,10 @@
 	* Tabla de sonidos
 * Verbos Regulares
 * Verbos Irregulares
-* Verbos Especiales
+* [Verbos Especiales](#verbos-especiales)
+Rever
+Voudre
+Faire
 * Reglas Especiales
 * Direcciones
 * Preposiciones de lugar
@@ -14,9 +17,15 @@
 * Contracciones - Casos
 
 # Verbos Especiales
-
-* Revé - Revé es un verbo y un sustantivo al mismo tiempo. Significa sueño o soñar. En español suele decirse 'Mi sueño es...', pero revé usa una sintaxis particular:
+## Rêver
+_Rêver_ es un verbo regular y un sustantivo al mismo tiempo. Significa sueño o soñar. En español suele decirse _'Yo sueño con...'_, pero _rêver_ usa otra preposición:
 
 ```
-Mon revé
+sujeto + rêver(conjugado) + de + verbo infinitivo
 ```
+Su pronunciación es /rev/, o, en cristiano, _gef_.
+
+### Ejemplos
+
+
+
