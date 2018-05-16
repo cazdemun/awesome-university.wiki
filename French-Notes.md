@@ -7,9 +7,12 @@
 * Verbos Regulares
 * Verbos Irregulares
 * [Verbos Especiales](#verbos-especiales)
-Rever
-Voudre
-Faire
+	* Rever
+	* Voudrais (vouloir)
+
+	* Faire
+* Adverbios
+	* Beacoup (es un adverbio)
 * Reglas Especiales
 * Direcciones
 * Preposiciones de lugar
