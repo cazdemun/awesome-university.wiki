@@ -21,7 +21,7 @@
 
 # Verbos Especiales
 ## Rêver
-_Rêver_ es un verbo regular y un sustantivo al mismo tiempo. Significa sueño o soñar. En español suele decirse _'Yo sueño con...'_, pero _rêver_ usa otra preposición:
+_Rêver_ es un verbo regular y un sustantivo al mismo tiempo. Significa soñar o sueño. En español suele decirse _'Yo sueño con...'_, pero _rêver_ usa otra preposición:
 
 ```
 sujeto + rêver(conjugado) + de + verbo infinitivo
