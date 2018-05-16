@@ -27,5 +27,7 @@ Su pronunciación es /rev/, o, en cristiano, _gef_.
 
 ### Ejemplos
 
-
+```
+Je rêve de faire du foot.
+```
 
