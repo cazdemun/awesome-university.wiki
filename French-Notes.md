@@ -25,6 +25,7 @@ _Rêver_ es un verbo regular y un sustantivo al mismo tiempo. Significa soñar o
 
 ```
 sujeto + rêver(conjugado) + de + verbo infinitivo
+sujeto + rêver(conjugado) + de + articulo + objeto?
 ```
 Su pronunciación es /rev/, o, en cristiano, _gef_.
 
