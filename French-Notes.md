@@ -13,13 +13,14 @@
 	* Faire
 * Adverbios
 	* Beacoup
+	* Aussi
 * Reglas Especiales
 * Preposiciones
 	* Preposiciones de lugar
 * Pronombres posesivos
 * Contracciones - Casos
 * [Sintaxis](#sintaxis)
-	* [Les pronoms toniques (Pronombres tónicos)](#le-pronoms-toniques)
+	* [Les pronoms toniques (Pronombres tónicos)](#les-pronoms-toniques)
 * [Uso diario](#uso-diario)
 	* [Les métiers](les-métiers)
 	* Direcciones
@@ -43,32 +44,28 @@ Je rêve de faire du foot.
 # Sintaxis
 
 ## Les pronoms toniques
+Páginas: 67
 
 Los pronombres tónicos se usan al lado (¿antes y/o después?) de una [preposicion] o cuando quiere marcarse una insistencia sobre el sujeto al inicio de la frase.
 
 El primer uso tiene un parecido con el español.
-
 ```
 Este regalo es para tú (ti).
 
 Él no quiere ir a la fiesta sin yo (mí).
-
 ```
-
 Los pronombres sujetos (él, tú, yo) reemplazan al sujeto, que van antes del verbo. Los pronombres tónicos van al lado de una preposición.
-
 ```
 Sophie va à la fête avec Paul.
 
 Elle va à la fête avec lui.
 ```
-
-
 El segundo uso es nativo del francés, aunque creo que hay un cierto equivalente en el inglés o en el español.
-
 ```
-```
+Tou aussi, tu es artiste?
 
+Nous, nous allons à la soirée de célibataires.
+```
 ### Tabla de pronombres tónicos
 
 Pronoms Sujets | Pronoms Toniques | Pronunciación
