@@ -11,6 +11,7 @@
 	* Rever
 	* Voudrais (vouloir)
 	* Faire
+	* Jouer
 * Adverbios
 	* Beacoup
 	* Aussi
