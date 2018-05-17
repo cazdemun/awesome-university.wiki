@@ -1,25 +1,31 @@
 # Table of contents
 
-* Pronunciacion
+* Fonética
 	* lieson liela ¿?
 	* Letras mudas
 	* Tabla de sonidos
+	* Escritura fonética
 * Verbos Regulares
 * Verbos Irregulares
 * [Verbos Especiales](#verbos-especiales)
 	* Rever
 	* Voudrais (vouloir)
-
 	* Faire
 * Adverbios
-	* Beacoup (es un adverbio)
+	* Beacoup
 * Reglas Especiales
-* Direcciones
-* Preposiciones de lugar
+* Preposiciones
+	* Preposiciones de lugar
 * Pronombres posesivos
 * Contracciones - Casos
+* [Sintaxis](#sintaxis)
+	* [Les pronoms toniques (Pronombres tónicos)](#le-pronoms-toniques)
+* [Uso diario](#uso-diario)
+	* [Les métiers](les-métiers)
+	* Direcciones
 
 # Verbos Especiales
+
 ## Rêver
 _Rêver_ es un verbo regular y un sustantivo al mismo tiempo. Significa soñar o sueño. En español suele decirse _'Yo sueño con...'_, pero _rêver_ usa otra preposición:
 
@@ -34,4 +40,50 @@ Su pronunciación es /rev/, o, en cristiano, _gef_.
 ```
 Je rêve de faire du foot.
 ```
+# Sintaxis
 
+## Les pronoms toniques
+
+Los pronombres tónicos se usan al lado (¿antes y/o después?) de una [preposicion] o cuando quiere marcarse una insistencia sobre el sujeto al inicio de la frase.
+
+El primer uso tiene un parecido con el español.
+
+```
+Este regalo es para tú (ti).
+
+Él no quiere ir a la fiesta sin yo (mí).
+
+```
+
+Los pronombres sujetos (él, tú, yo) reemplazan al sujeto, que van antes del verbo. Los pronombres tónicos van al lado de una preposición.
+
+```
+Sophie va à la fête avec Paul.
+
+Elle va à la fête avec lui.
+```
+
+
+El segundo uso es nativo del francés, aunque creo que hay un cierto equivalente en el inglés o en el español.
+
+```
+```
+
+### Tabla de pronombres tónicos
+
+Pronoms Sujets | Pronoms Toniques | Pronunciación
+-- | -- | --
+Je | moi |
+Tu | toi |
+Il | lui |
+Elle | elle |
+Nous | nous |
+Vous | vous |
+Ils | eux |
+Elles | elles |
+
+Pro tip: Todo es igual excepto Je, Tu, Il e Ils.
+
+# Uso diario
+
+## Les métiers
