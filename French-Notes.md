@@ -17,6 +17,7 @@
 * Reglas Especiales
 * Preposiciones
 	* Preposiciones de lugar
+	* Preposiciones de pertenencia (!!!!!)
 * Pronombres posesivos
 * Contracciones - Casos
 * [Sintaxis](#sintaxis)
@@ -52,7 +53,12 @@ El primer uso tiene un parecido con el español.
 ```
 Este regalo es para tú (ti).
 
+Ce cadeau est pour toi.
+
 Él no quiere ir a la fiesta sin yo (mí).
+
+Il ne veut pa à la fête sans moi.
+
 ```
 Los pronombres sujetos (él, tú, yo) reemplazan al sujeto, que van antes del verbo. Los pronombres tónicos van al lado de una preposición. Ignoro si 'ti' y 'mí' son llamados tónicos en español.
 ```
