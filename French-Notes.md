@@ -46,7 +46,7 @@ Je rêve de faire du foot.
 ## Les pronoms toniques
 Páginas: 67
 
-Los pronombres tónicos se usan al lado (¿antes y/o después?) de una [preposicion] o cuando quiere marcarse una insistencia sobre el sujeto al inicio de la frase.
+Los pronombres tónicos se usan al lado (¿antes y/o después?) de una [preposición]() o cuando quiere marcarse una insistencia sobre el sujeto al inicio de la frase.
 
 El primer uso tiene un parecido con el español.
 ```
@@ -54,7 +54,7 @@ Este regalo es para tú (ti).
 
 Él no quiere ir a la fiesta sin yo (mí).
 ```
-Los pronombres sujetos (él, tú, yo) reemplazan al sujeto, que van antes del verbo. Los pronombres tónicos van al lado de una preposición.
+Los pronombres sujetos (él, tú, yo) reemplazan al sujeto, que van antes del verbo. Los pronombres tónicos van al lado de una preposición. Ignoro si 'ti' y 'mí' son llamados tónicos en español.
 ```
 Sophie va à la fête avec Paul.
 
