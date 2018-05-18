@@ -16,3 +16,4 @@ Cambia dependiendo de la industria (ej. minería 5 años).
 El valor neto es el valor actual de los flujos. La tasa usada para convertir los periodos del flujo de caja a lo largo de la vida útil del proyecto se llama tasa de costo de oportunidad (COK).
 
 * bootstrap
+* BCP área de estudios economicos
