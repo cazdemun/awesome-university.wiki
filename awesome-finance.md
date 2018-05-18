@@ -1,11 +1,11 @@
-Evaluación de proyectos
+# Evaluación de proyectos
 
-Valor Actual Neto (VAN)
-Tasa Interna de Retorno (TIR)
-Relación Beneficio-Costo (B/C)
-Período de Recupero de Inversión (PR)
+* Valor Actual Neto (VAN)
+* Tasa Interna de Retorno (TIR)
+* Relación Beneficio-Costo (B/C)
+* Período de Recupero de Inversión (PR)
 
-VAN
+## Valor Actual Neto (VAN)
 
 El valor actual neto gira alrededor del concepto de flujo de caja y evaluación de proyectos.
 
