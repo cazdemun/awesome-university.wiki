@@ -47,6 +47,27 @@ Je rêve de faire du foot.
 
 ## Jouer
 
+Jouer es un verbo regular, sin embargo, el objeto al cual se refiere puede ser un juego (**un jeu**), un deporte (**un sport**) o un instrumento (**un instrument de musique**).
+
+### Para juego y deporte
+
+Base | Ejemplo | Caso
+-- | -- | --
+Je joue | au football | masc + consonante
+| au monopoly | masc + consonante
+| á la poupée | fem + consonante
+| á la | vocal
+| aux dames | plural
+
+### Para instrumentos musicales
+
+Base | Ejemplo | Caso
+-- | -- | --
+Je joue | du piano | masc + consonante
+| de la guitare | fem + consonante
+| de l'accordéon | vocal
+| des cymbales | plural
+
 # Sintaxis
 
 ## Les pronoms toniques
