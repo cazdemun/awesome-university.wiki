@@ -5,7 +5,7 @@
 * [Jouer](#jouer)
 
 ## Rêver
-_Rêver_ es un verbo regular y un sustantivo al mismo tiempo. Significa soñar o sueño. En español suele decirse _'Yo sueño con...'_, pero _rêver_ usa otra preposición:
+_Rêver_ es un verbo regular y un sustantivo al mismo tiempo. Significa soñar o sueño. En español suele decirse _'Yo sueño con...'_, pero _rêver_ usa la preposición `de`:
 
 ```
 sujeto + rêver(conjugado) + de + verbo infinitivo
@@ -13,10 +13,10 @@ sujeto + rêver(conjugado) + de + articulo + objeto?
 ```
 Su pronunciación es /rev/, o, en cristiano, _gef_.
 
-### Ejemplos
-```
-Je rêve de faire du foot.
-```
+Ejemplos |
+-- |
+Je rêve de faire du foot. |
+
 
 ## Jouer
 Jouer es un verbo regular, sin embargo, el objeto al cual se refiere puede ser un juego (**un jeu**), un deporte (**un sport**) o un instrumento (**un instrument de musique**).
