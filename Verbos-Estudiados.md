@@ -27,7 +27,7 @@ Ejemplo | Caso
 Je joue au football  | masc + consonante
 Je joue  au monopoly | masc + consonante
 Je joue  á la poupée | fem + consonante
-Je joue  á la        | vocal
+Je joue  á l'        | vocal
 Je joue  aux dames   | plural
 
 ### Para instrumentos musicales
