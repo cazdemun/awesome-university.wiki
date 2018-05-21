@@ -25,7 +25,7 @@
 * [Extras](#extras)
 
 # Tabla de Verbos Irregulares
-Infinitif | Indicatif
+Infinitif | Indicatif  |
 --        | --         | --
 |         | Présent    | Pron
 ||
