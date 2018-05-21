@@ -28,7 +28,6 @@
 Infinitif | Indicatif  | |
 --        | --         | --
 |         | Présent    | Prononciation
-||
 Faire | je fais        | [fɛ]
 |     | tu fais        | [fɛ]    
 |     | il/elle fait   | [fɛ]
