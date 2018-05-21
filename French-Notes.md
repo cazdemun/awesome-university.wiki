@@ -7,11 +7,11 @@
 	* Escritura fonética
 * Verbos Regulares
 * Verbos Irregulares
-* [Verbos Especiales](#verbos-especiales)
+* [Verbos Estudiados](#verbos-estudiados)
 	* Rever
 	* Voudrais (vouloir)
 	* Faire
-	* Jouer
+	* [Jouer](#jouer)
 * Adverbios
 	* Beacoup
 	* Aussi
@@ -26,8 +26,9 @@
 * [Uso diario](#uso-diario)
 	* [Les métiers](les-métiers)
 	* Direcciones
+*[Extras](#extras)
 
-# Verbos Especiales
+# Verbos Estudiados
 
 ## Rêver
 _Rêver_ es un verbo regular y un sustantivo al mismo tiempo. Significa soñar o sueño. En español suele decirse _'Yo sueño con...'_, pero _rêver_ usa otra preposición:
@@ -43,6 +44,9 @@ Su pronunciación es /rev/, o, en cristiano, _gef_.
 ```
 Je rêve de faire du foot.
 ```
+
+##Jouer
+
 # Sintaxis
 
 ## Les pronoms toniques
@@ -91,3 +95,8 @@ Pro tip: Todo es igual excepto Je, Tu, Il e Ils.
 # Uso diario
 
 ## Les métiers
+
+#Extras
+
+* par coeur - de memoria
+* bien sûr - por supuesto
