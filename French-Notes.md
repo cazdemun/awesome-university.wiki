@@ -26,8 +26,8 @@
 
 # Tabla de Verbos Irregulares
 Infinitif | Indicatif
---        | --
-|         | Présent | Pron
+--        | --         | --
+|         | Présent    | Pron
 ||
 Faire | je fais        | [fɛ]
 |     | tu fais        | [fɛ]    
