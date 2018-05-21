@@ -7,11 +7,7 @@
 	* Escritura fonética
 * Verbos Regulares
 * Verbos Irregulares
-* [Verbos Estudiados](#verbos-estudiados)
-	* Rever
-	* Voudrais (vouloir)
-	* Faire
-	* [Jouer](#jouer)
+* [Verbos Estudiados](verbos-estudiados)
 * Adverbios
 	* Beacoup
 	* Aussi
