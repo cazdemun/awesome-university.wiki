@@ -5,8 +5,8 @@
 	* Letras mudas
 	* Tabla de sonidos
 	* Escritura fonética
-* Verbos Regulares
-* Verbos Irregulares
+* [Conjugación de Verbos Regulares]
+* [Tabla de Verbos Irregulares]
 * [Verbos Estudiados](verbos-estudiados)
 * Adverbios
 	* Beacoup
@@ -19,10 +19,12 @@
 * Contracciones - Casos
 * [Sintaxis](#sintaxis)
 	* [Les pronoms toniques (Pronombres tónicos)](#les-pronoms-toniques)
-* [Uso diario](#uso-diario)
+* [Otros temas](#otros-temas)
 	* [Les métiers](les-métiers)
 	* Direcciones
 * [Extras](#extras)
+
+# Tabla de Verbos Irregulares
 
 # Sintaxis
 
@@ -69,7 +71,7 @@ Elles | elles |
 
 Pro tip: Todo es igual excepto Je, Tu, Il e Ils.
 
-# Uso diario
+# Otros Temas
 
 ## Les métiers
 
