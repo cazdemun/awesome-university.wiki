@@ -5,8 +5,8 @@
 	* Letras mudas
 	* Tabla de sonidos
 	* Escritura fonética
-* [Conjugación de Verbos Regulares]
-* [Tabla de Verbos Irregulares]
+* [Conjugación de Verbos Regulares]()
+* [Tabla de Verbos Irregulares](#tabla-de-verbos-irregulares)
 * [Verbos Estudiados](verbos-estudiados)
 * Adverbios
 	* Beacoup
@@ -25,6 +25,16 @@
 * [Extras](#extras)
 
 # Tabla de Verbos Irregulares
+Infinitif | Indicatif
+--        | --
+|         | Présent | Pron
+||
+Faire | je fais        | [fɛ]
+|     | tu fais        | [fɛ]    
+|     | il/elle fait   | [fɛ]
+|     | nous faison    | [fəzɔ̃]
+|     | vous faites    | [fɛt]
+|     | ils/elles font | [fɔ̃]
 
 # Sintaxis
 
