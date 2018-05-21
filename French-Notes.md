@@ -25,9 +25,9 @@
 * [Extras](#extras)
 
 # Tabla de Verbos Irregulares
-Infinitif | Indicatif  | Indicatif 
+Infinitif | Indicatif  | |
 --        | --         | --
-|         | Présent    | Pron
+|         | Présent    | Prononciation
 ||
 Faire | je fais        | [fɛ]
 |     | tu fais        | [fɛ]    
