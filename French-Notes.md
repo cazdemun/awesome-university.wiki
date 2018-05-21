@@ -28,46 +28,6 @@
 	* Direcciones
 *[Extras](#extras)
 
-# Verbos Estudiados
-
-## Rêver
-_Rêver_ es un verbo regular y un sustantivo al mismo tiempo. Significa soñar o sueño. En español suele decirse _'Yo sueño con...'_, pero _rêver_ usa otra preposición:
-
-```
-sujeto + rêver(conjugado) + de + verbo infinitivo
-sujeto + rêver(conjugado) + de + articulo + objeto?
-```
-Su pronunciación es /rev/, o, en cristiano, _gef_.
-
-### Ejemplos
-
-```
-Je rêve de faire du foot.
-```
-
-## Jouer
-
-Jouer es un verbo regular, sin embargo, el objeto al cual se refiere puede ser un juego (**un jeu**), un deporte (**un sport**) o un instrumento (**un instrument de musique**).
-
-### Para juego y deporte
-
-Base | Ejemplo | Caso
--- | -- | --
-Je joue | au football | masc + consonante
-| au monopoly | masc + consonante
-| á la poupée | fem + consonante
-| á la | vocal
-| aux dames | plural
-
-### Para instrumentos musicales
-
-Base | Ejemplo | Caso
--- | -- | --
-Je joue | du piano | masc + consonante
-| de la guitare | fem + consonante
-| de l'accordéon | vocal
-| des cymbales | plural
-
 # Sintaxis
 
 ## Les pronoms toniques
