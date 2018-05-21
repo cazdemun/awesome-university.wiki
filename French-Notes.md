@@ -22,7 +22,7 @@
 * [Uso diario](#uso-diario)
 	* [Les métiers](les-métiers)
 	* Direcciones
-*[Extras](#extras)
+* [Extras](#extras)
 
 # Sintaxis
 
@@ -73,7 +73,6 @@ Pro tip: Todo es igual excepto Je, Tu, Il e Ils.
 
 ## Les métiers
 
-#Extras
-
+# Extras
 * par coeur - de memoria
 * bien sûr - por supuesto
