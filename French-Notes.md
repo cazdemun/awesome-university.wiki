@@ -45,7 +45,7 @@ Su pronunciación es /rev/, o, en cristiano, _gef_.
 Je rêve de faire du foot.
 ```
 
-##Jouer
+## Jouer
 
 # Sintaxis
 
