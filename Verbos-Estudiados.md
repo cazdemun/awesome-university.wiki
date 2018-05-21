@@ -17,7 +17,6 @@ Ejemplos |
 -- |
 Je rêve de faire du foot. |
 
-
 ## Jouer
 Jouer es un verbo regular, sin embargo, el objeto al cual se refiere puede ser un juego (**un jeu**), un deporte (**un sport**) o un instrumento (**un instrument de musique**).
 
