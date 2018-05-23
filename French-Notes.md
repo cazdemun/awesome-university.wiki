@@ -44,23 +44,19 @@ Páginas: 67
 Los pronombres tónicos se usan al lado (¿antes y/o después?) de una [preposición]() o cuando quiere marcarse una insistencia sobre el sujeto al inicio de la frase.
 
 El primer uso tiene un parecido con el español.
-```
-Este regalo es para tú (ti).
 
-Ce cadeau est pour toi.
+Español | Français
+--      | --
+Este regalo es para tú (ti).             | Ce cadeau est pour toi.
+Él no quiere ir a la fiesta sin yo (mí). | Il ne veut pa à la fête sans moi.
 
-Él no quiere ir a la fiesta sin yo (mí).
-
-Il ne veut pa à la fête sans moi.
-
-```
 Los pronombres sujetos (él, tú, yo) reemplazan al sujeto, que van antes del verbo. Los pronombres tónicos van al lado de una preposición. Ignoro si 'ti' y 'mí' son llamados tónicos en español.
-```
-Sophie va à la fête avec Paul.
 
-Elle va à la fête avec lui.
-```
-El segundo uso es nativo del francés, aunque creo que hay un cierto equivalente en el inglés o en el español.
+Original | Pronombres
+--       | --
+Sophie va à la fête avec Paul. | Elle va à la fête avec lui.
+
+El segundo uso es nativo del francés, aunque creo que hay un cierto equivalente en el inglés o en el español. En este caso se usa para enfatizar el sujeto al inicio de la oración.
 ```
 Tou aussi, tu es artiste?
 
@@ -91,3 +87,4 @@ Páginas: 67
 # Extras
 * par coeur - de memoria
 * bien sûr - por supuesto
+* La s es [z] cuando está entre dos vocales
