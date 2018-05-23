@@ -19,6 +19,7 @@
 * Contracciones - Casos
 * [Sintaxis](#sintaxis)
 	* [Les pronoms toniques (Pronombres tónicos)](#les-pronoms-toniques)
+	* [Le masculin et le féminin des adjectifs qualificatifs](#le-masculin-et-le-féminin-des-adjectifs-qualificatifs)
 * [Otros temas](#otros-temas)
 	* [Les métiers](les-métiers)
 	* Direcciones
@@ -68,17 +69,20 @@ Nous, nous allons à la soirée de célibataires.
 ### Tabla de pronombres tónicos
 
 Pronoms Sujets | Pronoms Toniques | Pronunciación
--- | -- | --
-Je | moi |
-Tu | toi |
-Il | lui |
-Elle | elle |
-Nous | nous |
-Vous | vous |
-Ils | eux |
+--             | --               | --
+Je    | moi   |
+Tu    | toi   |
+Il    | lui   |
+Elle  | elle  |
+Nous  | nous  |
+Vous  | vous  |
+Ils   | eux   |
 Elles | elles |
 
 Pro tip: Todo es igual excepto Je, Tu, Il e Ils.
+
+## Le masculin et le féminin des adjectifs qualificatifs
+Páginas: 67
 
 # Otros Temas
 
