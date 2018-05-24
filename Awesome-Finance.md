@@ -4,6 +4,7 @@
 * Tasa Interna de Retorno (TIR)
 * Relación Beneficio-Costo (B/C)
 * Período de Recupero de Inversión (PR)
+* Análisis de reemplazo
 
 ## Valor Actual Neto (VAN)
 
