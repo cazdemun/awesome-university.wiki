@@ -4,7 +4,6 @@
 * Tasa Interna de Retorno (TIR)
 * Relación Beneficio-Costo (B/C)
 * Período de Recupero de Inversión (PR)
-* Análisis de reemplazo
 
 ## Valor Actual Neto (VAN)
 
@@ -18,3 +17,12 @@ El valor neto es el valor actual de los flujos. La tasa usada para convertir los
 
 * bootstrap
 * BCP área de estudios economicos
+
+# Análisis de reemplazo
+
+* Valor Actual de Costos (VAC)
+* Costo Anual Uniforme equivalente (CAUE)
+* Mínimo Común Múltiplo de vidas útiles (MCM)
+* Costo Capitalizado (CC)
+
+Valor de salvataje
