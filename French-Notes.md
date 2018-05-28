@@ -1,5 +1,6 @@
 # Table of contents
 
+* [Categorías Gramaticales](categorías-gramaticales)
 * Fonética
 	* lieson liela ¿?
 	* Letras mudas
